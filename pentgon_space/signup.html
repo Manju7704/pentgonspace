@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/signup.css">
+</head>
+<body>
+   <div class="signup">
+     <form onsubmit="signup(event)">
+             <input type="text" id="username" placeholder="Enter the username" required><br />
+             <br>
+             <input type="password" id="password" placeholder="Enter The Password" required><br />
+             <br>
+            <input type="text" id="email" placeholder="Enter the Email" required><br />
+                 <br>
+            <!-- Male<input type="radio" name="gender">
+            FeMale<input type="radio" name="gender"><br /><br /> -->
+            
+            <button  type="submit">Submit</button>
+            <button>Cancel</button>
+            <!-- <a href="login.html">login</a> -->
+        </fieldset>
+    </form>
+   </div>
+
+    <script>
+
+           function signup(event){
+            event.preventDefault();
+            const username=document.getElementById("username").value;
+            const password=document.getElementById("password").value;
+            const email=document.getElementById("email").value;
+            
+            localStorage.setItem("username",username)
+            localStorage.setItem("password",password)
+            localStorage.setItem("email",email)
+
+            alert("signup successful")
+
+            window.location.href="login.html";
+
+           }
+
+
+
+
+
+
+
+    </script>
+</body>
+</html>
